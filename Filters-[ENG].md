@@ -28,3 +28,4 @@ Anime Filters (Blocks anime ads) | ![][Filter_Size_Anime] | [Click][Filter_Subsc
 [Tag_Prerelease]: https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=&style=for-the-badge
 
 [![TH](https://img.shields.io/badge/Change%20language-TH-red?style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/Filters-%5BTH%5D)
+[install guide](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)
