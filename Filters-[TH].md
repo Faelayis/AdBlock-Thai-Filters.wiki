@@ -5,7 +5,8 @@
 ![release](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
 ![pre-releases](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=pre-releases&style=flat-square)
 
-## :page_facing_up: รายการฟิลเตอร์
+## :page_facing_up: รายการฟิลเตอร์ 
+_[วิธีติดตั้ง](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)_
 รายการ | ขนาด | เพิ่มเข้ารายการ | ลิงก์โดยตรง | เผยแพร่
 |:---------:|:-------:|:-------:|:--------:|:---------:|
 Thai Ads all Filters (บล็อกโฆษณาทั้งหมด) | ![][Filter_Size_all] | [เพิ่ม][Filter_Subscribe_all] | [ลิงค์][Direct_all] | ![][tag_all]
@@ -28,4 +29,3 @@ Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) 
 [Tag_Prerelease]: https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=&style=for-the-badge
 
 [![ENG](https://img.shields.io/badge/Change%20language-ENG-blue?style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/Filters-%5BENG%5D)
-[วิธีติดตั้ง](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)
