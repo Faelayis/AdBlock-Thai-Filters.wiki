@@ -28,3 +28,4 @@ Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) 
 [Tag_Prerelease]: https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=&style=for-the-badge
 
 [![ENG](https://img.shields.io/badge/Change%20language-ENG-blue?style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/Filters-%5BENG%5D)
+[วิธีติดตั้ง](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)
