@@ -5,12 +5,12 @@
 ![release](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
 ![pre-releases](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=pre-releases&style=flat-square)
 
-## :page_facing_up: Lists (รายการ)
-List รายการ | Size ขนาด | Subscribe & Add เพิ่มเข้ารายการ | Direct Link ลิงก์โดยตรง | Releases
+## :page_facing_up: Lists
+List | Size | Subscribe & Add | Direct Link | Releases
 |:---------:|:-------:|:-------:|:--------:|:---------:|
-Thai Ads all Filters (บล็อกโฆษณาทั้งหมด) | ![][Filter_Size_all] | [Click][Filter_Subscribe_all] | [Link][Direct_all] | ![][tag_all]
-Thai Ads all Filters Pre-release (ทดสอบก่อนปล่อยจริง) | ![][Filter Size_Prerelease] | [Click][Filter_Subscribe_Prerelease] | [Link][Direct_Prerelease] | ![][Tag_Prerelease]
-Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) | ![][Filter_Size_Anime] | [Click][Filter_Subscribe_Anime] | [Link][Direct_Anime] |
+Thai Ads all Filters (Block all ads) | ![][Filter_Size_all] | [Click][Filter_Subscribe_all] | [Link][Direct_all] | ![][tag_all]
+Thai Ads all Filters Pre-release (Test before the actual release) | ![][Filter Size_Prerelease] | [Click][Filter_Subscribe_Prerelease] | [Link][Direct_Prerelease] | ![][Tag_Prerelease]
+Anime Filters (Blocks anime ads) | ![][Filter_Size_Anime] | [Click][Filter_Subscribe_Anime] | [Link][Direct_Anime] |
 
 [Filter_Subscribe_all]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/F1rstStr0ke/adblock-thai-filters/master/filters.txt&title=AdsBlockThaiFilters
 [Direct_all]: https://raw.githubusercontent.com/F1rstStr0ke/AdBlock-Thai-Filters/master/filters.txt
