@@ -1,4 +1,4 @@
-# Ads Block Thai Filters
+# ฟิลเตอร์บล็อกโฆษณา
 ![Last-commit](https://img.shields.io/github/last-commit/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
 ![Stars](https://img.shields.io/github/stars/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
 ![License](https://img.shields.io/github/license/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
