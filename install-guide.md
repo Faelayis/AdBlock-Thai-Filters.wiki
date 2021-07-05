@@ -5,6 +5,6 @@ Support [![Chrome](https://img.shields.io/badge/Chrome-dbe4eb?style=flat-square&
 [Ublock Origin](https://addons.mozilla.org/th/firefox/addon/ublock-origin/) or [Adblock Plus](https://addons.mozilla.org/th/firefox/addon/adblock-plus/) 
 Support [![Firefox](https://img.shields.io/badge/Firefox-0095DD?style=flat-square&logo=Firefox)](https://www.mozilla.org/en-US/firefox/new/) 
 ### 2.Subscribe & Add Filters
-[Filters list](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/Filters-%5BENG%5D)
+[Filters list](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters#readme)
 
 ### Done :)
