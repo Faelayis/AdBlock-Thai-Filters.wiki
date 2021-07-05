@@ -5,13 +5,14 @@
 ![release](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)
 ![pre-releases](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=pre-releases&style=flat-square)
 
-## :page_facing_up: รายการฟิลเตอร์ 
-_[วิธีติดตั้ง](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)_
-รายการ | ขนาด | เพิ่มเข้ารายการ | ลิงก์โดยตรง | เผยแพร่
-|:---------:|:-------:|:-------:|:--------:|:---------:|
-Thai Ads all Filters (บล็อกโฆษณาทั้งหมด) | ![][Filter_Size_all] | [เพิ่ม][Filter_Subscribe_all] | [ลิงค์][Direct_all] | ![][tag_all]
-Thai Ads all Filters Pre-release (ทดสอบก่อนปล่อยจริง) | ![][Filter Size_Prerelease] | [เพิ่ม][Filter_Subscribe_Prerelease] | [ลิงค์][Direct_Prerelease] | ![][Tag_Prerelease]
-Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) | ![][Filter_Size_Anime] | [เพิ่ม][Filter_Subscribe_Anime] | [ลิงค์][Direct_Anime] |
+
+_[ติดตั้งส่วนขยาย](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)_
+## :page_facing_up: Lists (รายการสำหรับประเทศไทย)
+รายการ | ขนาด | เพิ่มเข้ารายการ | ลิงก์โดยตรง
+|:---------:|:-------:|:-------:|:--------:
+Thai Ads all Filters (บล็อกโฆษณาทั้งหมด) | ![][Filter_Size_all] | [คลิก][Filter_Subscribe_all] | [ลิงค์][Direct_all] |
+Thai Ads all Filters Pre-release (ทดสอบก่อนปล่อยจริง) | ![][Filter Size_Prerelease] | [คลิก][Filter_Subscribe_Prerelease] | [ลิงค์][Direct_Prerelease] 
+Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) | ![][Filter_Size_Anime] | [คลิก][Filter_Subscribe_Anime] | [ลิงค์][Direct_Anime] |
 
 [Filter_Subscribe_all]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/F1rstStr0ke/adblock-thai-filters/master/filters.txt&title=AdsBlockThaiFilters
 [Direct_all]: https://raw.githubusercontent.com/F1rstStr0ke/AdBlock-Thai-Filters/master/filters.txt
@@ -27,5 +28,18 @@ Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) 
 [Direct_Prerelease]: https://raw.githubusercontent.com/F1rstStr0ke/AdBlock-Thai-Filters/master/filters-pre-release.txt
 [Filter Size_Prerelease]: https://img.shields.io/github/size/F1rstStr0ke/AdBlock-Thai-Filters/filters-pre-release.txt?style=flat-square
 [Tag_Prerelease]: https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=&style=for-the-badge
+
+## :page_facing_up: โปรไฟล์
+
+รายการ | ขนาด | ดาวน์โหลดโปรไฟล์ | ลิงก์โดยตรง | ส่วนขยาย
+|:---------:|:-------:|:-------:|:--------:|:--------:|
+Ads Block All (บล็อกโฆษณาทั้งหมด) | ![][Profile_Size] | [คลิก][Profile_Download] | [Raw][Profile_Direct] | [uBlock Origin][uBlock_Origin_link]
+
+[Profile_Download]: https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/blob/master/Profile/uBlock%20Origin/Profile.txt
+[Profile_Direct]: https://raw.githubusercontent.com/F1rstStr0ke/AdBlock-Thai-Filters/master/Profile/uBlock%20Origin/Profile.txt
+[Profile_Size]: https://img.shields.io/github/size/F1rstStr0ke/AdBlock-Thai-Filters/Profile/uBlock%2520Origin/Profile.txt?style=flat-square
+[uBlock_Origin_link]: https://chrome.google.com/webstore/detail/ublock-origin/cjpalhdlnbpafiamejdnhcphjbkeiagm
+
+#### [วิธีติดตั้งโปรไฟล์](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/import-Profile)<br>
 
 [![ENG](https://img.shields.io/badge/Change%20language-ENG-blue?style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/Filters-%5BENG%5D)
