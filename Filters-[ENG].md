@@ -5,6 +5,7 @@
 [![release](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/releases)
 [![pre-releases](https://img.shields.io/github/v/release/F1rstStr0ke/AdBlock-Thai-Filters?include_prereleases&label=pre-releases&style=flat-square)](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/releases)
 
+_[install extension](https://github.com/F1rstStr0ke/AdBlock-Thai-Filters/wiki/install-guide)_
 ## :page_facing_up: Lists (List for Thailand)
 List | Size | Subscribe & Add| Direct Link
 |:---------:|:-------:|:-------:|:--------:
