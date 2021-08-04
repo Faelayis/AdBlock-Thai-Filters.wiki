@@ -10,9 +10,15 @@ _[ติดตั้งส่วนขยาย](https://github.com/F1rstStr0ke/
 ## :page_facing_up: Lists (รายการสำหรับประเทศไทย)
 รายการ | ขนาด | เพิ่มเข้ารายการ | ลิงก์โดยตรง
 |:---------:|:-------:|:-------:|:--------:
+Thai Banner all (บล็อกแบนเนอร์ทั้งหมด) | ![][Filter_Banner_Size_all] | [คลิก][Filter_Banner_Subscribe_all] | [ลิงค์][Direct_Banner_all] |
 Thai Ads all Filters (บล็อกโฆษณาทั้งหมด) | ![][Filter_Size_all] | [คลิก][Filter_Subscribe_all] | [ลิงค์][Direct_all] |
 Thai Ads all Filters Pre-release (ทดสอบก่อนปล่อยจริง) | ![][Filter Size_Prerelease] | [คลิก][Filter_Subscribe_Prerelease] | [ลิงค์][Direct_Prerelease] 
 Anime Filters (บล็อกโฆษณาเฉพาะอนิเมะ) | ![][Filter_Size_Anime] | [คลิก][Filter_Subscribe_Anime] | [ลิงค์][Direct_Anime] |
+
+[Filter_Banner_Subscribe_all]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/Faelayis/adblock-thai-filters/master/banner-all.txt&title=AdsBlockThaiBannerAll
+[Direct_Banner_all]: https://raw.githubusercontent.com/Faelayis/AdBlock-Thai-Filters/master/banner-all.txt
+[Filter_Banner_Size_all]: https://img.shields.io/github/size/Faelayis/AdBlock-Thai-Filters/banner-all.txt?style=flat-square
+[Tag_Banner_all]: https://img.shields.io/github/v/release/Faelayis/AdBlock-Thai-Filters?label=&style=for-the-badge
 
 [Filter_Subscribe_all]: https://subscribe.adblockplus.org/?location=https://raw.githubusercontent.com/F1rstStr0ke/adblock-thai-filters/master/filters.txt&title=AdsBlockThaiFilters
 [Direct_all]: https://raw.githubusercontent.com/F1rstStr0ke/AdBlock-Thai-Filters/master/filters.txt
